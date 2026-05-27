@@ -1,1 +1,1 @@
-# Sales_Application
+Java -- Springboot -- React.js -- AWS 
